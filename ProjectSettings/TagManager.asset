@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Pumpkin
+  - Enter Door
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 1047487001
+    locked: 0
+  - name: Foreground/ground
+    uniqueID: 1049212395
+    locked: 0
+  - name: Lantern
+    uniqueID: 4063854109
+    locked: 0
+  - name: Player
+    uniqueID: 2227243689
+    locked: 0
+  - name: Monster
+    uniqueID: 1656707069
+    locked: 0
